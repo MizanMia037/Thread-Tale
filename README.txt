@@ -1,0 +1,2 @@
+Thread & Tale — Saudia
+Open index.html or publish all files at the root of GitHub Pages. Internet is needed for Unsplash inspiration photos and Three.js. Product photos are illustrative references, not verified photographs of Saudia's work. Cart and custom request are localStorage demos; no payments or email delivery. Original custom layout, not a modification of an identified third-party template; the existing-template requirement is not fulfilled. Images and WebGL were not live tested.
